@@ -88,7 +88,7 @@ Auralis is a music player for Windows and the web, currently in development. It 
   <br/>
   <img width="75%" src="https://streak-stats.demolab.com?user=LamaLa2115&theme=transparent&hide_border=true&ring=56B5AE&fire=56B5AE&currStreakLabel=56B5AE" alt="Contribution streak" />
   <br/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=LamaLa2115&bg_color=00000000&color=56b5ae&line=347d79&point=56b5ae&hide_border=true" alt="Contribution activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LamaLa2115&bg_color=00000000&color=56b5ae&line=347d79&point=56b5ae&hide_border=true" alt="Contribution activity graph" />
 </div>
 
 ---
