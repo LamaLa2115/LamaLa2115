@@ -4,7 +4,7 @@
   <a href="https://github.com/LamaLa2115"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&pause=1200&color=56B5AE&center=true&vCenter=true&width=600&lines=Contributor+%40+Liner;Auralis+%E2%80%94+Development+Paused;Software+Developer+%26+Electronics+Student;Building+at+the+intersection+of+music+and+tech" alt="Software developer and electronics student" /></a>
   <br/>
   <a href="https://github.com/tryliner/desktop"><img src="https://img.shields.io/badge/Liner-Contributor-347d79?style=flat-square&logo=github&logoColor=white" alt="Liner Contributor" /></a>
-  <a href="https://github.com/aural1s"><img src="https://img.shields.io/badge/Auralis-Development_Paused-64748b?style=flat-square&logo=github&logoColor=white" alt="Auralis" /></a>
+  <img src="https://img.shields.io/badge/Auralis-Development_Paused-64748b?style=flat-square&logo=github&logoColor=white" alt="Auralis" />
   <a href="https://github.com/LamaLa2115?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-24292f?style=flat-square&logo=github" alt="Projects" /></a>
   <img src="https://komarev.com/ghpvc/?username=LamaLa2115&style=flat-square&color=347d79" alt="Profile views" />
 </div>
@@ -14,7 +14,7 @@
 Hey, I'm Bartosz — a software developer and electronics student from Poland. I enjoy building applications that bring together functional engineering, thoughtful interfaces and music.
 
 - Contributor to **[Liner](https://github.com/tryliner/desktop)**, a modern desktop music application.
-- Contributed to **[Auralis](https://github.com/aural1s)** — development is currently on hold.
+- Contributed to **Auralis** — development is currently on hold.
 - Exploring desktop and mobile development, audio applications and API integrations.
 - Interested in UI/UX, embedded systems, microcontrollers and PCB design.
 - Outside of coding: music production, Formula 1 (Ferrari), anime and manga.
@@ -28,16 +28,7 @@ A modern desktop music application. I contribute to the project as part of my in
 [Repository](https://github.com/tryliner/desktop) · [My contributions](https://github.com/tryliner/desktop/pulls?q=is%3Apr+author%3ALamaLa2115)
 
 
-<div align="center">
-  <a href="https://github.com/aural1s">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aural1s/.github/main/profile/assets/banner-dark.gif">
-      <img width="100%" src="https://raw.githubusercontent.com/aural1s/.github/main/profile/assets/banner-light.gif" alt="Auralis" />
-    </picture>
-  </a>
-</div>
-
-### [Auralis](https://github.com/aural1s) · On hold
+### Auralis · On hold
 
 *Your own music, made to look the way it sounds.*
 
@@ -53,7 +44,6 @@ Auralis is a music player project for Windows and the web. Development is curren
 | Project stack | Rust, Tauri 2, Svelte 5, WebGL2 |
 | License | GPL-3.0-only |
 
-[Organization](https://github.com/aural1s) · [Project overview](https://github.com/aural1s/.github/blob/main/profile/README.md) · [Mobile repository](https://github.com/aural1s/mobile)
 
 ## Selected projects
 
@@ -106,6 +96,6 @@ Auralis is a music player project for Windows and the web. Development is curren
 <div align="center">
   <sub>Always learning. Always building.</sub>
   <br/>
-  <a href="https://github.com/LamaLa2115">GitHub</a> · <a href="https://github.com/tryliner/desktop">Liner</a> · <a href="https://github.com/aural1s">Auralis</a>
+  <a href="https://github.com/LamaLa2115">GitHub</a> · <a href="https://github.com/tryliner/desktop">Liner</a>
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:347d79&height=100&section=footer" alt="" />
 </div>
