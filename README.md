@@ -1,9 +1,9 @@
 <!-- Layout inspired by https://github.com/PtPrashantTripathi/ptprashanttripathi -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:347d79&height=190&section=header&text=LamaLa2115&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=40" alt="LamaLa2115" />
-  <a href="https://github.com/LamaLa2115"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&pause=1200&color=56B5AE&center=true&vCenter=true&width=600&lines=Co-Lead+Developer+%40+Auralis;Software+Developer+%26+Electronics+Student;Building+at+the+intersection+of+music+and+tech" alt="Software developer and electronics student" /></a>
+  <a href="https://github.com/LamaLa2115"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&pause=1200&color=56B5AE&center=true&vCenter=true&width=600&lines=Auralis+%E2%80%94+Development+Paused;Software+Developer+%26+Electronics+Student;Building+at+the+intersection+of+music+and+tech" alt="Software developer and electronics student" /></a>
   <br/>
-  <a href="https://github.com/aural1s"><img src="https://img.shields.io/badge/Auralis-Co--Lead_Developer-347d79?style=flat-square&logo=github&logoColor=white" alt="Auralis" /></a>
+  <a href="https://github.com/aural1s"><img src="https://img.shields.io/badge/Auralis-Development_Paused-64748b?style=flat-square&logo=github&logoColor=white" alt="Auralis" /></a>
   <a href="https://github.com/LamaLa2115?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-24292f?style=flat-square&logo=github" alt="Projects" /></a>
   <img src="https://komarev.com/ghpvc/?username=LamaLa2115&style=flat-square&color=347d79" alt="Profile views" />
 </div>
@@ -12,12 +12,12 @@
 
 Hey, I'm Bartosz — a software developer and electronics student from Poland. I enjoy building applications that bring together functional engineering, thoughtful interfaces and music.
 
-- Currently working as a **Co-Lead Developer at [Auralis](https://github.com/aural1s)**.
+- Contributed to **[Auralis](https://github.com/aural1s)** — development is currently on hold.
 - Exploring desktop and mobile development, audio applications and API integrations.
 - Interested in UI/UX, embedded systems, microcontrollers and PCB design.
 - Outside of coding: music production, Formula 1 (Ferrari), anime and manga.
 
-## Currently building
+## Featured project
 
 <div align="center">
   <a href="https://github.com/aural1s">
@@ -28,14 +28,15 @@ Hey, I'm Bartosz — a software developer and electronics student from Poland. I
   </a>
 </div>
 
-### [Auralis](https://github.com/aural1s) · Co-Lead Developer
+### [Auralis](https://github.com/aural1s) · On hold
 
 *Your own music, made to look the way it sounds.*
 
-Auralis is a music player for Windows and the web, currently in development. It focuses on personal music libraries, expressive audio visualizations and a seamless listening experience.
+Auralis is a music player project for Windows and the web. Development is currently paused. It focuses on personal music libraries, expressive audio visualizations and a seamless listening experience.
 
 | Focus | Details |
 | :--- | :--- |
+| Status | Development paused |
 | Library | Local music, metadata and artwork |
 | Stage | Audio-reactive 3D visualizations |
 | Playback | Gapless playback, fades and queue management |
